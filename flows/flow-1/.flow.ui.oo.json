@@ -1,0 +1,13 @@
+{
+  "nodes": {
+    "audio_to_midi#1": {
+      "contentWidth": 520.3156371349886,
+      "rfNode": {
+        "position": {
+          "x": 64.5,
+          "y": 194
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "audio-to-midi": "音频转 MIDI",
+  "mp3-wav-midi-midi": "这个项目可以将音频文件(如 MP3、WAV 和其他格式)转换为 MIDI 文件。MIDI 文件是计算机能够理解的音乐符号 - 它们包含了哪些音符被演奏、何时演奏以及演奏时长等信息。",
+  "audio-to-midi-1": "音频转MIDI #1",
+  "test-audio-to-midi-conversion": "测试音频转 MIDI",
+  "audio-to-midi2": "音频转 MIDI",
+  "convert-audio-files-to-midi-using-spotify-s-basic-pitch-model-su": "使用 Spotify 的 Basic Pitch 模型将音频文件转换为 MIDI。支持单一乐器录音的多音轨转录。",
+  "audio-file-path-supports-mp3-wav-flac-ogg-m4a": "音频文件路径（支持 mp3、wav、flac、ogg、m4a）",
+  "minimum-energy-required-for-note-onset-detection-0-0-1-0-higher": "检测音符起始所需的最小能量（0.0-1.0，数值越高，检测到的音符越少）",
+  "minimum-energy-required-for-frame-level-note-detection-0-0-1-0": "帧级音符检测所需的最小能量（0.0-1.0）",
+  "minimum-note-duration-in-seconds": "最短音符时值（秒）",
+  "minimum-frequency-in-hz-null-for-no-limit": "最小频率（赫兹）（无上限请填 null）",
+  "maximum-frequency-in-hz-null-for-no-limit": "最大频率（Hz）（无上限请填null）"
+}

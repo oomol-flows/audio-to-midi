@@ -1,0 +1,71 @@
+inputs_def:
+  - handle: audio_file
+    description: "%audio-file-path-supports-mp3-wav-flac-ogg-m4a%"
+    json_schema:
+      type: string
+      ui:widget: file
+    value: /oomol-driver/oomol-storage/Area22211_audio_trimmed.mp3
+    nullable: false
+
+  - handle: onset_threshold
+    description: "%minimum-energy-required-for-note-onset-detection-0-0-1-0-higher%"
+    json_schema:
+      type: number
+      minimum: 0.0
+      maximum: 1.0
+    value: 0.5
+    nullable: true
+
+  - handle: frame_threshold
+    description: "%minimum-energy-required-for-frame-level-note-detection-0-0-1-0%"
+    json_schema:
+      type: number
+      minimum: 0.0
+      maximum: 1.0
+    value: 0.3
+    nullable: true
+
+  - handle: minimum_note_length
+    description: "%minimum-note-duration-in-seconds%"
+    json_schema:
+      type: number
+      minimum: 0.0
+    value: 0.127
+    nullable: true
+
+  - handle: minimum_frequency
+    description: "%minimum-frequency-in-hz-null-for-no-limit%"
+    json_schema:
+      type: number
+      minimum: 0.0
+    value:
+    nullable: true
+
+  - handle: maximum_frequency
+    description: "%maximum-frequency-in-hz-null-for-no-limit%"
+    json_schema:
+      type: number
+      minimum: 0.0
+    value:
+    nullable: true
+
+outputs_def:
+  - handle: midi_file
+    description: "Generated MIDI file path"
+    json_schema:
+      type: string
+
+  - handle: note_count
+    description: "Total number of notes detected"
+    json_schema:
+      type: integer
+
+executor:
+  name: python
+  options:
+    entry: __init__.py
+    spawn: false
+
+title: "%audio-to-midi2%"
+icon: ":carbon:music:"
+description: "%convert-audio-files-to-midi-using-spotify-s-basic-pitch-model-su%"

@@ -1,0 +1,12 @@
+version: 0.0.1
+scripts:
+  # Script executed when the container is first loaded
+  # eg: bootstrap: poetry add pandas
+  bootstrap: |
+    npm install
+    poetry install --no-root
+name: audio-to-midi
+icon: ./icon.png
+displayName: "%audio-to-midi%"
+description: "%mp3-wav-midi-midi%"
+repository: https://github.com/oomol-flows/audio-to-midi.git

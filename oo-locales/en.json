@@ -1,0 +1,14 @@
+{
+  "audio-to-midi": "Audio to MIDI",
+  "mp3-wav-midi-midi": "This project can convert audio files (such as MP3, WAV, and other formats) into MIDI files. MIDI files are a form of musical notation that computers can understand—they contain information about which notes are played, when they are played, and how long they are played for.",
+  "audio-to-midi-1": "Audio to MIDI #1",
+  "test-audio-to-midi-conversion": "Test Audio to MIDI Conversion",
+  "audio-to-midi2": "Audio to MIDI",
+  "convert-audio-files-to-midi-using-spotify-s-basic-pitch-model-su": "Convert audio files to MIDI using Spotify's Basic Pitch model. Supports polyphonic transcription for single instrument recordings.",
+  "audio-file-path-supports-mp3-wav-flac-ogg-m4a": "Audio file path (supports mp3, wav, flac, ogg, m4a)",
+  "minimum-energy-required-for-note-onset-detection-0-0-1-0-higher": "Minimum energy required for note onset detection (0.0-1.0, higher = fewer notes)",
+  "minimum-energy-required-for-frame-level-note-detection-0-0-1-0": "Minimum energy required for frame-level note detection (0.0-1.0)",
+  "minimum-note-duration-in-seconds": "Minimum note duration in seconds",
+  "minimum-frequency-in-hz-null-for-no-limit": "Minimum frequency in Hz (null for no limit)",
+  "maximum-frequency-in-hz-null-for-no-limit": "Maximum frequency in Hz (null for no limit)"
+}

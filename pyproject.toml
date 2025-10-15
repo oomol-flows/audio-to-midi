@@ -1,0 +1,23 @@
+[project]
+name = "audio-to-midi"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "alwaysmavs",email = "beingswu@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.10,<3.13"
+dependencies = [
+    "tensorflow (>=2.0,<2.16)",
+    "basic-pitch (>=0.4.0,<0.5.0)",
+    "onnxruntime (>=1.23.1,<2.0.0)"
+]
+
+[tool.poetry]
+package-mode = false
+packages = [{include = "audio_to_midi", from = "src"}]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
